@@ -65,6 +65,28 @@ classification.
   Wisconsin Diagnostic Breast Cancer dataset
 - Evaluated overfitting and model limitations
 
+### SINS Programming Language
+
+A custom programming language developed as a collaborative
+computer science project exploring language design,
+syntax, parsing, and interpretation.
+
+**Role: Project Lead and Development Coordinator**
+
+- Led a four-member software development team.
+- Coordinated project planning, task delegation,
+  development milestones, and team collaboration.
+- Managed GitHub repository workflows, branches,
+  and pull request coordination.
+- Contributed to language design, syntax specifications,
+  UML modeling, and technical documentation.
+- Coordinated development of the lexer, parser,
+  abstract syntax tree, and interpreter.
+- Oversaw project integration and deliverable preparation.
+
+Focus: Programming language design, interpreter
+development, technical leadership, and team management.
+
 ## Technical Skills
 
 ### Programming Languages
