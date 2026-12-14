@@ -65,7 +65,7 @@ classification.
   Wisconsin Diagnostic Breast Cancer dataset
 - Evaluated overfitting and model limitations
 
-### SINS Programming Language
+### [SINS Programming Language](https://github.com/sapan-khadka/CS390-SINS-Language-Project)
 
 A custom programming language developed as a collaborative
 computer science project exploring language design,
