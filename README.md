@@ -1,0 +1,113 @@
+# Hi, I'm Sapan Khadka
+
+**Computer Science Student | Software Engineering | Artificial Intelligence**
+
+I'm a senior computer science student interested in
+building practical software systems at the intersection
+of artificial intelligence, software architecture,
+and business innovation.
+
+I enjoy turning complex problems into structured,
+maintainable, and testable software solutions.
+
+## Areas of Interest
+
+- Artificial Intelligence and Machine Learning
+- AI Agent Orchestration
+- Software Engineering and System Architecture
+- Full-Stack Application Development
+- Database Design and Data Engineering
+- Technology Entrepreneurship
+
+## Selected Projects
+
+### UnifyOS / NSA-Connect
+
+An organization management platform exploring how
+AI-assisted workflows can simplify organizational
+operations, event planning, financial management,
+and team collaboration.
+
+Focus: Full-stack development, SaaS architecture,
+AI integration, security, and product development.
+
+### Autonomous Engineering Orchestration (AEO)
+
+An experimental approach to coordinating AI-assisted
+software engineering workflows with structured
+planning, implementation, verification, and governance.
+
+Focus: AI agents, engineering automation,
+system architecture, and human oversight.
+
+### FamilyFlow
+
+An offline-first family budgeting and purchase
+scheduling prototype.
+
+- Requirements-driven software development
+- Deadline-aware purchase scheduling
+- UML and architecture documentation
+- Python and Flask implementation
+- 10 automated tests passed
+
+### Optimization and Neural Networks
+
+An experimental machine learning project exploring
+gradient-based optimization and neural network
+classification.
+
+- Implemented Gradient Descent and Stochastic
+  Gradient Descent
+- Conducted 18 optimization experiments
+- Developed interactive epoch visualizations
+- Achieved 98.84% held-out test accuracy on the
+  Wisconsin Diagnostic Breast Cancer dataset
+- Evaluated overfitting and model limitations
+
+## Technical Skills
+
+### Programming Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+### Artificial Intelligence and Data
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+### Development and Databases
+
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+
+## Currently Exploring
+
+- Reliable AI-assisted software engineering
+- Multi-agent coordination and orchestration
+- Scalable software architecture
+- Automated testing and engineering governance
+- Building technology products around real-world needs
+
+## Long-Term Goal
+
+To combine technical expertise, product thinking,
+and business knowledge to build meaningful
+technology-driven companies.
+
+## Connect
+
+[GitHub](https://github.com/sapan-khadka)
+
+---
+
+Always learning, building, and improving.
