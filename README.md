@@ -87,6 +87,25 @@ syntax, parsing, and interpretation.
 Focus: Programming language design, interpreter
 development, technical leadership, and team management.
 
+### [TechCart — Database Engineering & Data Virtualization](https://github.com/sapan-khadka/TechCart-Database)
+
+A PostgreSQL and Python data virtualization component developed
+for a collaborative mobile e-commerce application.
+
+**Role: Database Developer & Data Virtualization Developer**
+
+- Designed a seven-table relational database with constraints
+  and entity relationships.
+- Implemented transactional checkout, inventory management,
+  and historical purchase-price preservation using PL/pgSQL.
+- Built a Python data layer combining local PostgreSQL products
+  with external DummyJSON catalog data.
+- Verified three SQL test scripts, a 29-product unified catalog,
+  and local catalog recovery during simulated API failure.
+
+Focus: PostgreSQL, SQL, Python, data virtualization,
+transactional integrity, and database engineering.
+
 ### Minimum Cash Flow Debt Simplifier
 
 A collaborative Java application that simplifies group
