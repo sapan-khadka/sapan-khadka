@@ -87,6 +87,24 @@ syntax, parsing, and interpretation.
 Focus: Programming language design, interpreter
 development, technical leadership, and team management.
 
+### Minimum Cash Flow Debt Simplifier
+
+A collaborative Java application that simplifies group
+financial obligations using graph-based data structures
+and greedy optimization.
+
+- Weighted directed graphs and HashMap adjacency lists
+- Priority queues and heap-based debt settlement
+- BigDecimal monetary calculations
+- CSV expense processing and executable JAR packaging
+- Achieved a 50% transaction reduction in the sample
+  scenario, reducing six debt edges to three settlements
+- Contributed to technical presentation, architecture
+  explanation, and team coordination
+
+Focus: Data structures, algorithms, Java,
+object-oriented programming, and collaborative development.
+
 ## Technical Skills
 
 ### Programming Languages
