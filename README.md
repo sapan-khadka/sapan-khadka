@@ -65,6 +65,24 @@ classification.
   Wisconsin Diagnostic Breast Cancer dataset
 - Evaluated overfitting and model limitations
 
+### [Automated A/B Tester — Experiment Analytics](https://github.com/sapan-khadka/Automated-A-B-tester)
+
+A Python-based statistical decision-support application
+for evaluating controlled experiments.
+
+**Role: Independent Developer**
+
+- Implemented frequentist hypothesis testing and Bayesian inference.
+- Developed an interactive Streamlit dashboard and FastAPI REST API.
+- Integrated statistical power analysis, sample-size planning,
+  and CSV/JSON exports.
+- Verified 76 automated tests and successful GitHub Actions CI.
+- Completed dependency vulnerability screening with no known
+  vulnerabilities found.
+
+Focus: Python, statistical computing, data analytics,
+API development, and software quality.
+
 ### [SINS Programming Language](https://github.com/sapan-khadka/CS390-SINS-Language-Project)
 
 A custom programming language developed as a collaborative
