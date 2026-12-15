@@ -64,6 +64,7 @@ Database and data virtualization developer. Designed a seven-table PostgreSQL sc
 ![QEMU regression tests passed](https://img.shields.io/badge/QEMU%20regression%20tests%20passed-E0E7FF?style=flat-square&color=E0E7FF&labelColor=E0E7FF)
 
 Collaborative systems project extending MIT xv6 with selective syscall tracing and fork inheritance; passed local QEMU regression tests. Team: Sapan Khadka, Swopnil Dahal, Nazha Hossain.
+
 ![C](https://img.shields.io/badge/C-E2E8F0?style=flat-square&color=E2E8F0&labelColor=E2E8F0) ![RISC-V](https://img.shields.io/badge/RISC--V-E2E8F0?style=flat-square&color=E2E8F0&labelColor=E2E8F0) ![QEMU](https://img.shields.io/badge/QEMU-E2E8F0?style=flat-square&color=E2E8F0&labelColor=E2E8F0)
 
 
