@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sapan-khadka55/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-DBEAFE?style=for-the-badge&color=DBEAFE&labelColor=DBEAFE" /></a>
-  <a href="https://github.com/sapan-khadka"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-E0E7FF?style=for-the-badge&logo=github&logoColor=3730A3&color=E0E7FF&labelColor=E0E7FF" /></a>
+  <a href="https://www.linkedin.com/in/sapan-khadka55/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge" /></a>
+  <a href="https://github.com/sapan-khadka"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-312E81?style=for-the-badge&amp;logo=github" /></a>
 </p>
 
 **Computer Science Senior | Software Engineering & Artificial Intelligence**
@@ -90,31 +90,31 @@ AI agent reliability, governance–autonomy trade-offs, multi-agent coordination
 
 ### Programming Languages
 
-![Python](https://img.shields.io/badge/Python-E2E8F0?style=flat-square&logo=python&logoColor=334155&color=E2E8F0&labelColor=E2E8F0)
-![Java](https://img.shields.io/badge/Java-E2E8F0?style=flat-square&logo=openjdk&logoColor=334155&color=E2E8F0&labelColor=E2E8F0)
-![JavaScript](https://img.shields.io/badge/JavaScript-E2E8F0?style=flat-square&logo=javascript&logoColor=334155&color=E2E8F0&labelColor=E2E8F0)
-![SQL](https://img.shields.io/badge/SQL-E2E8F0?style=flat-square&logo=mysql&logoColor=334155&color=E2E8F0&labelColor=E2E8F0)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-![C](https://img.shields.io/badge/C-E2E8F0?style=flat-square&logo=c&logoColor=334155&color=E2E8F0&labelColor=E2E8F0)
+![C](https://img.shields.io/badge/C-334155?style=flat-square&logo=c&logoColor=white)
 
 ### Artificial Intelligence and Data
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-E2E8F0?style=flat-square&logo=tensorflow&logoColor=334155&color=E2E8F0&labelColor=E2E8F0)
-![NumPy](https://img.shields.io/badge/NumPy-E2E8F0?style=flat-square&logo=numpy&logoColor=334155&color=E2E8F0&labelColor=E2E8F0)
-![Pandas](https://img.shields.io/badge/Pandas-E2E8F0?style=flat-square&logo=pandas&logoColor=334155&color=E2E8F0&labelColor=E2E8F0)
-![Scikit Learn](https://img.shields.io/badge/scikit--learn-E2E8F0?style=flat-square&logo=scikitlearn&logoColor=334155&color=E2E8F0&labelColor=E2E8F0)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
 ### Development and Databases
 
-![Flask](https://img.shields.io/badge/Flask-E2E8F0?style=flat-square&logo=flask&logoColor=334155&color=E2E8F0&labelColor=E2E8F0)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-E2E8F0?style=flat-square&logo=postgresql&logoColor=334155&color=E2E8F0&labelColor=E2E8F0)
-![MySQL](https://img.shields.io/badge/MySQL-E2E8F0?style=flat-square&logo=mysql&logoColor=334155&color=E2E8F0&labelColor=E2E8F0)
-![Git](https://img.shields.io/badge/Git-E2E8F0?style=flat-square&logo=git&logoColor=334155&color=E2E8F0&labelColor=E2E8F0)
-![GitHub](https://img.shields.io/badge/GitHub-E2E8F0?style=flat-square&logo=github&logoColor=334155&color=E2E8F0&labelColor=E2E8F0)
-![Android](https://img.shields.io/badge/Android-E2E8F0?style=flat-square&logo=android&logoColor=334155&color=E2E8F0&labelColor=E2E8F0)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 
-![FastAPI](https://img.shields.io/badge/FastAPI-E2E8F0?style=flat-square&logo=fastapi&logoColor=334155&color=E2E8F0&labelColor=E2E8F0)
-![GitHub Actions](https://img.shields.io/badge/CI-E0E7FF?style=flat-square&logo=githubactions&logoColor=3730A3&color=E0E7FF&labelColor=E0E7FF)
+![FastAPI](https://img.shields.io/badge/FastAPI-0F766E?style=flat-square&logo=fastapi&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/CI-4338CA?style=flat-square&logo=githubactions&logoColor=white)
 
 Additional experience: automated testing and continuous integration.
 
