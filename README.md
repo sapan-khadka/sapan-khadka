@@ -1,165 +1,32 @@
 # Hi, I'm Sapan Khadka
 
-**Computer Science Student | Software Engineering | Artificial Intelligence**
+**Computer Science Senior | Software Engineering & Artificial Intelligence**
 
-I'm a senior computer science student interested in
-building practical software systems at the intersection
-of artificial intelligence, software architecture,
-and business innovation.
+I build practical, testable software systems with interests in backend engineering, AI, software architecture, and technology entrepreneurship. My projects span independent development, academic experimentation, and collaborative engineering.
 
-I enjoy turning complex problems into structured,
-maintainable, and testable software solutions.
+## Featured Engineering Projects
 
-## Areas of Interest
+| Project | Highlights |
+| --- | --- |
+| [Automated A/B Tester](https://github.com/sapan-khadka/Automated-A-B-tester) | Independent developer. Built a Streamlit dashboard and FastAPI API for statistical testing, Bayesian inference, and sample-size planning; 76 automated tests and CI. |
+| [Optimization and Neural Networks](https://github.com/sapan-khadka/optimization-and-neural-networks) | Undergraduate ML project: 18 optimization experiments, 17 automated tests, CI, and reproducible results. TensorFlow classifier achieved 98.84% on a held-out test set; educational use only. |
+| [SINS Programming Language](https://github.com/sapan-khadka/CS390-SINS-Language-Project) | Project lead and development coordinator for a four-member team. Contributed to language design, specifications, UML, documentation, and integration; coordinated GitHub workflows. |
+| [TechCart Database](https://github.com/sapan-khadka/TechCart-Database) | Database and data virtualization developer. Designed a seven-table PostgreSQL schema, transactional checkout, and Python catalog integration; verified three SQL test scripts. |
+| [xv6-strace](https://github.com/sapan-khadka/xv6-strace) | Collaborative systems project extending MIT xv6 with selective syscall tracing and fork inheritance; passed local QEMU regression tests. Team: Sapan Khadka, Swopnil Dahal, Nazha Hossain. |
 
-- Artificial Intelligence and Machine Learning
-- AI Agent Orchestration
-- Software Engineering and System Architecture
-- Full-Stack Application Development
-- Database Design and Data Engineering
-- Technology Entrepreneurship
+## Additional Academic Projects
 
-## Selected Projects
+- **FamilyFlow** — Offline-first budgeting and deadline-aware purchase scheduling prototype using Python and Flask, requirements-driven development, UML, and 10 automated tests.
+- **Minimum Cash Flow Debt Simplifier** — Collaborative Java project using weighted graphs, priority queues, and BigDecimal. Reduced six debt edges to three settlements in the sample scenario. Contributed to architecture explanation, technical presentation, and team coordination.
 
-### UnifyOS / NSA-Connect
+## Current Initiatives
 
-An organization management platform exploring how
-AI-assisted workflows can simplify organizational
-operations, event planning, financial management,
-and team collaboration.
+- **UnifyOS / NSA-Connect** — Organization management platform exploring AI-assisted workflows, event planning, financial management, and team collaboration. Focus: full-stack development, SaaS architecture, security, and product development.
+- **Autonomous Engineering Orchestration (AEO)** — Experimental approach to coordinating AI-assisted engineering workflows through structured planning, implementation, verification, and governance.
 
-Focus: Full-stack development, SaaS architecture,
-AI integration, security, and product development.
+## Research Interests
 
-### Autonomous Engineering Orchestration (AEO)
-
-An experimental approach to coordinating AI-assisted
-software engineering workflows with structured
-planning, implementation, verification, and governance.
-
-Focus: AI agents, engineering automation,
-system architecture, and human oversight.
-
-### FamilyFlow
-
-An offline-first family budgeting and purchase
-scheduling prototype.
-
-- Requirements-driven software development
-- Deadline-aware purchase scheduling
-- UML and architecture documentation
-- Python and Flask implementation
-- 10 automated tests passed
-
-### [Optimization and Neural Networks](https://github.com/sapan-khadka/optimization-and-neural-networks)
-
-An undergraduate machine learning project exploring
-gradient-based optimization, polynomial regression,
-and neural network classification.
-
-- Implemented Gradient Descent and Stochastic Gradient Descent
-  using NumPy, with 18 comparative optimization experiments.
-- Developed interactive epoch visualizations and reproduced
-  the original experimental results.
-- Built a TensorFlow neural network achieving 98.84% accuracy
-  on a held-out Wisconsin Diagnostic Breast Cancer test set.
-- Added 17 automated tests and GitHub Actions continuous integration.
-- Documented overfitting, experimental limitations, and
-  educational-only use of the classifier.
-
-Focus: Python, NumPy, TensorFlow, optimization,
-machine learning, reproducibility, and software testing.
-
-### [Automated A/B Tester — Experiment Analytics](https://github.com/sapan-khadka/Automated-A-B-tester)
-
-A Python-based statistical decision-support application
-for evaluating controlled experiments.
-
-**Role: Independent Developer**
-
-- Implemented frequentist hypothesis testing and Bayesian inference.
-- Developed an interactive Streamlit dashboard and FastAPI REST API.
-- Integrated statistical power analysis, sample-size planning,
-  and CSV/JSON exports.
-- Verified 76 automated tests and successful GitHub Actions CI.
-- Completed dependency vulnerability screening with no known
-  vulnerabilities found.
-
-Focus: Python, statistical computing, data analytics,
-API development, and software quality.
-
-### [SINS Programming Language](https://github.com/sapan-khadka/CS390-SINS-Language-Project)
-
-A custom programming language developed as a collaborative
-computer science project exploring language design,
-syntax, parsing, and interpretation.
-
-**Role: Project Lead and Development Coordinator**
-
-- Led a four-member software development team.
-- Coordinated project planning, task delegation,
-  development milestones, and team collaboration.
-- Managed GitHub repository workflows, branches,
-  and pull request coordination.
-- Contributed to language design, syntax specifications,
-  UML modeling, and technical documentation.
-- Coordinated development of the lexer, parser,
-  abstract syntax tree, and interpreter.
-- Oversaw project integration and deliverable preparation.
-
-Focus: Programming language design, interpreter
-development, technical leadership, and team management.
-
-### [TechCart — Database Engineering & Data Virtualization](https://github.com/sapan-khadka/TechCart-Database)
-
-A PostgreSQL and Python data virtualization component developed
-for a collaborative mobile e-commerce application.
-
-**Role: Database Developer & Data Virtualization Developer**
-
-- Designed a seven-table relational database with constraints
-  and entity relationships.
-- Implemented transactional checkout, inventory management,
-  and historical purchase-price preservation using PL/pgSQL.
-- Built a Python data layer combining local PostgreSQL products
-  with external DummyJSON catalog data.
-- Verified three SQL test scripts, a 29-product unified catalog,
-  and local catalog recovery during simulated API failure.
-
-Focus: PostgreSQL, SQL, Python, data virtualization,
-transactional integrity, and database engineering.
-
-### [xv6-strace — Operating Systems & Kernel Engineering](https://github.com/sapan-khadka/xv6-strace)
-
-A collaborative CS380 project extending MIT's xv6 RISC-V teaching operating system with selective, per-process system-call tracing.
-
-- Added a `trace(int mask)` interface with kernel-side logging of selected system calls.
-- Implemented per-process trace masks and inheritance across `fork()`.
-- Documented syscall dispatch, kernel changes, and upstream MIT xv6 attribution.
-- Verified selective tracing, child inheritance, and disabling tracing using deterministic tests and a reusable output checker.
-- Passed the xv6 `usertests -q` regression suite in local QEMU testing.
-
-**Project team:** Sapan Khadka, Swopnil Dahal, Nazha Hossain.
-
-Focus: C, operating systems, RISC-V, kernel internals, QEMU, and regression testing.
-
-### Minimum Cash Flow Debt Simplifier
-
-A collaborative Java application that simplifies group
-financial obligations using graph-based data structures
-and greedy optimization.
-
-- Weighted directed graphs and HashMap adjacency lists
-- Priority queues and heap-based debt settlement
-- BigDecimal monetary calculations
-- CSV expense processing and executable JAR packaging
-- Achieved a 50% transaction reduction in the sample
-  scenario, reducing six debt edges to three settlements
-- Contributed to technical presentation, architecture
-  explanation, and team coordination
-
-Focus: Data structures, algorithms, Java,
-object-oriented programming, and collaborative development.
+AI agent reliability, governance–autonomy trade-offs, multi-agent coordination, and software engineering automation. Interested in experimentally studying how oversight affects agent productivity and reliability.
 
 ## Technical Skills
 
@@ -186,24 +53,12 @@ object-oriented programming, and collaborative development.
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 
-## Currently Exploring
+Additional experience: C, FastAPI, automated testing, and continuous integration.
 
-- Reliable AI-assisted software engineering
-- Multi-agent coordination and orchestration
-- Scalable software architecture
-- Automated testing and engineering governance
-- Building technology products around real-world needs
+## Leadership & Goals
 
-## Long-Term Goal
-
-To combine technical expertise, product thinking,
-and business knowledge to build meaningful
-technology-driven companies.
+I enjoy coordinating collaborative engineering projects and combining technical expertise with product thinking and business knowledge to build useful technology.
 
 ## Connect
 
 [GitHub](https://github.com/sapan-khadka)
-
----
-
-Always learning, building, and improving.
