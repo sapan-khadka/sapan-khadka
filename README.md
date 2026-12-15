@@ -1,10 +1,27 @@
-# Hi, I'm Sapan Khadka
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Sapan Khadka — Engineering Intelligent Systems" width="100%" />
+</p>
+
+<h1 align="center">Hi, I'm Sapan Khadka</h1>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sapan-khadka55/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge" /></a>
+  <a href="https://github.com/sapan-khadka"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-312E81?style=for-the-badge&amp;logo=github" /></a>
+</p>
 
 **Computer Science Senior | Software Engineering & Artificial Intelligence**
 
 I build practical, testable software systems with interests in backend engineering, AI, software architecture, and technology entrepreneurship. My projects span independent development, academic experimentation, and collaborative engineering.
 
+## Engineering Focus
+
+| Software Engineering | Artificial Intelligence | Research Interests | Entrepreneurship |
+| :---: | :---: | :---: | :---: |
+| Reliable systems | ML & AI agents | Autonomy & governance | Technology products |
+
 ## Featured Engineering Projects
+
+**5 public projects · 9 portfolio projects · 18 optimization experiments**
 
 | Project | Highlights |
 | --- | --- |
@@ -25,6 +42,8 @@ I build practical, testable software systems with interests in backend engineeri
 - **Autonomous Engineering Orchestration (AEO)** — Experimental approach to coordinating AI-assisted engineering workflows through structured planning, implementation, verification, and governance.
 
 ## Research Interests
+
+**Proposed direction: The Governance–Autonomy Trade-off in AI Agents**
 
 AI agent reliability, governance–autonomy trade-offs, multi-agent coordination, and software engineering automation. Interested in experimentally studying how oversight affects agent productivity and reliability.
 
@@ -53,6 +72,10 @@ AI agent reliability, governance–autonomy trade-offs, multi-agent coordination
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 
+![C](https://img.shields.io/badge/C-334155?style=flat-square&logo=c&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0F766E?style=flat-square&logo=fastapi&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/CI-4338CA?style=flat-square&logo=githubactions&logoColor=white)
+
 Additional experience: C, FastAPI, automated testing, and continuous integration.
 
 ## Leadership & Goals
@@ -61,4 +84,4 @@ I enjoy coordinating collaborative engineering projects and combining technical 
 
 ## Connect
 
-[GitHub](https://github.com/sapan-khadka)
+[LinkedIn](https://www.linkedin.com/in/sapan-khadka55/) · [GitHub](https://github.com/sapan-khadka)
