@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sapan-khadka55/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge" /></a>
-  <a href="https://github.com/sapan-khadka"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-312E81?style=for-the-badge&amp;logo=github" /></a>
+  <a href="https://www.linkedin.com/in/sapan-khadka55/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
+  <a href="https://github.com/sapan-khadka"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
 </p>
 
 **Computer Science Senior | Software Engineering & Artificial Intelligence**
