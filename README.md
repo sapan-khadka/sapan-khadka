@@ -64,7 +64,6 @@ Database and data virtualization developer. Designed a seven-table PostgreSQL sc
 ![QEMU regression tests passed](https://img.shields.io/badge/QEMU%20regression%20tests%20passed-E0E7FF?style=flat-square&color=E0E7FF&labelColor=E0E7FF)
 
 Collaborative systems project extending MIT xv6 with selective syscall tracing and fork inheritance; passed local QEMU regression tests. Team: Sapan Khadka, Swopnil Dahal, Nazha Hossain.
-
 ![C](https://img.shields.io/badge/C-E2E8F0?style=flat-square&color=E2E8F0&labelColor=E2E8F0) ![RISC-V](https://img.shields.io/badge/RISC--V-E2E8F0?style=flat-square&color=E2E8F0&labelColor=E2E8F0) ![QEMU](https://img.shields.io/badge/QEMU-E2E8F0?style=flat-square&color=E2E8F0&labelColor=E2E8F0)
 
 
@@ -97,12 +96,18 @@ AI agent reliability, governance–autonomy trade-offs, multi-agent coordination
 
 ![C](https://img.shields.io/badge/C-334155?style=flat-square&logo=c&logoColor=white)
 
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
 ### Artificial Intelligence and Data
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Scikit Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=black)
 
 ### Development and Databases
 
@@ -112,11 +117,26 @@ AI agent reliability, governance–autonomy trade-offs, multi-agent coordination
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-
 ![FastAPI](https://img.shields.io/badge/FastAPI-0F766E?style=flat-square&logo=fastapi&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/CI-4338CA?style=flat-square&logo=githubactions&logoColor=white)
 
-Additional experience: automated testing and continuous integration.
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+### DevOps, Testing and Engineering Tools
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![PlantUML](https://img.shields.io/badge/PlantUML-64748B?style=flat-square)
+![QEMU](https://img.shields.io/badge/QEMU-FF6600?style=flat-square&logo=qemu&logoColor=white)
+![GNU Make](https://img.shields.io/badge/GNU%20Make-334155?style=flat-square)
+
+Additional project experience: containerized development, REST APIs, database migrations (Alembic), automated testing, continuous integration, and UML modeling.
 
 ## Leadership & Goals
 
