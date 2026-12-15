@@ -124,6 +124,20 @@ for a collaborative mobile e-commerce application.
 Focus: PostgreSQL, SQL, Python, data virtualization,
 transactional integrity, and database engineering.
 
+### [xv6-strace — Operating Systems & Kernel Engineering](https://github.com/sapan-khadka/xv6-strace)
+
+A collaborative CS380 project extending MIT's xv6 RISC-V teaching operating system with selective, per-process system-call tracing.
+
+- Added a `trace(int mask)` interface with kernel-side logging of selected system calls.
+- Implemented per-process trace masks and inheritance across `fork()`.
+- Documented syscall dispatch, kernel changes, and upstream MIT xv6 attribution.
+- Verified selective tracing, child inheritance, and disabling tracing using deterministic tests and a reusable output checker.
+- Passed the xv6 `usertests -q` regression suite in local QEMU testing.
+
+**Project team:** Sapan Khadka, Swopnil Dahal, Nazha Hossain.
+
+Focus: C, operating systems, RISC-V, kernel internals, QEMU, and regression testing.
+
 ### Minimum Cash Flow Debt Simplifier
 
 A collaborative Java application that simplifies group
