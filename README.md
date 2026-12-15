@@ -51,19 +51,24 @@ scheduling prototype.
 - Python and Flask implementation
 - 10 automated tests passed
 
-### Optimization and Neural Networks
+### [Optimization and Neural Networks](https://github.com/sapan-khadka/optimization-and-neural-networks)
 
-An experimental machine learning project exploring
-gradient-based optimization and neural network
-classification.
+An undergraduate machine learning project exploring
+gradient-based optimization, polynomial regression,
+and neural network classification.
 
-- Implemented Gradient Descent and Stochastic
-  Gradient Descent
-- Conducted 18 optimization experiments
-- Developed interactive epoch visualizations
-- Achieved 98.84% held-out test accuracy on the
-  Wisconsin Diagnostic Breast Cancer dataset
-- Evaluated overfitting and model limitations
+- Implemented Gradient Descent and Stochastic Gradient Descent
+  using NumPy, with 18 comparative optimization experiments.
+- Developed interactive epoch visualizations and reproduced
+  the original experimental results.
+- Built a TensorFlow neural network achieving 98.84% accuracy
+  on a held-out Wisconsin Diagnostic Breast Cancer test set.
+- Added 17 automated tests and GitHub Actions continuous integration.
+- Documented overfitting, experimental limitations, and
+  educational-only use of the classifier.
+
+Focus: Python, NumPy, TensorFlow, optimization,
+machine learning, reproducibility, and software testing.
 
 ### [Automated A/B Tester — Experiment Analytics](https://github.com/sapan-khadka/Automated-A-B-tester)
 
