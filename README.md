@@ -3,11 +3,12 @@
 </p>
 
 <p align="center">
+  <a href="https://portfolio-sapan-khadkas-projects.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/sapan-khadka55/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
   <a href="https://github.com/sapan-khadka"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
 </p>
 
-**Computer Science Senior | Software Engineering & Artificial Intelligence**
+**Computer and Information Science Senior | Software Engineering & Artificial Intelligence**
 
 I build practical, testable software systems with interests in backend engineering, AI, software architecture, and technology entrepreneurship. My projects span independent development, academic experimentation, and collaborative engineering.
 
@@ -33,7 +34,7 @@ I build practical, testable software systems with interests in backend engineeri
 
 ## Featured Engineering Projects
 
-**5 public projects · 9 portfolio projects · 18 optimization experiments**
+**5 public projects · 10 portfolio projects · 18 optimization experiments**
 
 ### [Automated A/B Tester](https://github.com/sapan-khadka/Automated-A-B-tester)
 
@@ -97,7 +98,6 @@ Built an AI-assisted organization management platform for the Nepalese Students'
 
 - Membership management, event coordination, financial reporting and attendance tracking.
 - AI-assisted announcements, meeting minutes, checklists and organizational knowledge.
-- Winner of a university pitch competition.
 
 ### UnifyOS — Founder & Project Lead
 
@@ -105,7 +105,7 @@ An organization management platform in active development, extending the experie
 
 - Multi-tenant architecture, organization management and AI-assisted workflows.
 - MVP-first development with automated verification and structured engineering governance.
-- Winner of a university pitch competition as Border Vision.
+- Winner of a university pitch competition presenting Border Vision (UnifyOS), the broader multi-university vision of NSA-Connect.
 
 ### Autonomous Engineering Orchestration (AEO)
 
@@ -181,7 +181,7 @@ Additional project experience: containerized development, REST APIs, database mi
 - Vice President, Nepalese Students' Association.
 - Founder and project lead, UnifyOS.
 - Led a four-member SINS programming language development team.
-- Pitch competition winner for NSA-Connect and Border Vision (UnifyOS).
+- University pitch competition winner for Border Vision (UnifyOS), extending the vision of NSA-Connect.
 - President's List — 4 times.
 - Dean's List — 3 times.
 
