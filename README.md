@@ -15,6 +15,22 @@ I build practical, testable software systems with interests in backend engineeri
 
 ![Software Engineering](https://img.shields.io/badge/Software%20Engineering-DBEAFE?style=flat-square&color=DBEAFE&labelColor=DBEAFE) ![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-EDE9FE?style=flat-square&color=EDE9FE&labelColor=EDE9FE) ![Research Interests](https://img.shields.io/badge/Research%20Interests-CFFAFE?style=flat-square&color=CFFAFE&labelColor=CFFAFE) ![Entrepreneurship](https://img.shields.io/badge/Entrepreneurship-D1FAE5?style=flat-square&color=D1FAE5&labelColor=D1FAE5)
 
+## Open-Source Contributions
+
+### [Tortoise ORM — Merged Contribution](https://github.com/tortoise/tortoise-orm/pull/2468)
+
+![Merged](https://img.shields.io/badge/PR%20%232468-Merged-8250DF?style=flat-square)
+![Python](https://img.shields.io/badge/Python-E2E8F0?style=flat-square)
+![Testing](https://img.shields.io/badge/2283%20tests%20passed-E0E7FF?style=flat-square)
+
+- Implemented RunSQL serialization support in MigrationWriter.
+- Preserved forward and reverse SQL, parameterized statements, operation ordering, and transaction settings.
+- Added regression and round-trip tests.
+- Validated changes against 2,283 passing local tests.
+- Reviewed, approved, and merged upstream in December 2026.
+
+[View merged pull request #2468](https://github.com/tortoise/tortoise-orm/pull/2468)
+
 ## Featured Engineering Projects
 
 **5 public projects · 9 portfolio projects · 18 optimization experiments**
@@ -73,18 +89,39 @@ Collaborative systems project extending MIT xv6 with selective syscall tracing a
 - **FamilyFlow** — Offline-first budgeting and deadline-aware purchase scheduling prototype using Python and Flask, requirements-driven development, UML, and 10 automated tests.
 - **Minimum Cash Flow Debt Simplifier** — Collaborative Java project using weighted graphs, priority queues, and BigDecimal. Reduced six debt edges to three settlements in the sample scenario. Contributed to architecture explanation, technical presentation, and team coordination.
 
-## Current Initiatives
+## Engineering Experience & Current Initiatives
 
-- **UnifyOS / NSA-Connect** — Organization management platform exploring AI-assisted workflows, event planning, financial management, and team collaboration. Focus: full-stack development, SaaS architecture, security, and product development.
-- **Autonomous Engineering Orchestration (AEO)** — Experimental approach to coordinating AI-assisted engineering workflows through structured planning, implementation, verification, and governance.
+### NSA-Connect — Developer & NSA Vice President
 
-## Research Interests
+Built an AI-assisted organization management platform for the Nepalese Students' Association at Southeast Missouri State University, serving approximately 70–80 members, including seven board members.
 
-**Proposed direction: The Governance–Autonomy Trade-off in AI Agents**
+- Membership management, event coordination, financial reporting and attendance tracking.
+- AI-assisted announcements, meeting minutes, checklists and organizational knowledge.
+- Winner of a university pitch competition.
 
-![Proposed experiment comparing oversight levels and measuring productivity, reliability and oversight cost](assets/research-direction.svg)
+### UnifyOS — Founder & Project Lead
 
-AI agent reliability, governance–autonomy trade-offs, multi-agent coordination, and software engineering automation. Interested in experimentally studying how oversight affects agent productivity and reliability.
+An organization management platform in active development, extending the experience gained through NSA-Connect toward a multi-organization university ecosystem.
+
+- Multi-tenant architecture, organization management and AI-assisted workflows.
+- MVP-first development with automated verification and structured engineering governance.
+- Winner of a university pitch competition as Border Vision.
+
+### Autonomous Engineering Orchestration (AEO)
+
+An experimental engineering orchestration system connecting AI-assisted planning, implementation, verification and human oversight.
+
+## Research Experience
+
+**Quantifying the Governance–Autonomy Trade-off in AI Coding Agents**
+
+Undergraduate research under the supervision of Dr. Junaid Shuja at Southeast Missouri State University.
+
+![Research direction comparing oversight levels and measuring productivity, reliability and cost](assets/research-direction.svg)
+
+- Investigating how mandatory automated verification affects AI coding-agent reliability, productivity and cost-efficiency.
+- Designing controlled experiments using identical coding tasks, hidden test suites, execution time and token consumption.
+- Status: Ongoing research — literature review and experimental design.
 
 ## Technical Skills
 
@@ -139,9 +176,16 @@ AI agent reliability, governance–autonomy trade-offs, multi-agent coordination
 
 Additional project experience: containerized development, REST APIs, database migrations (Alembic), automated testing, continuous integration, and UML modeling.
 
-## Leadership & Goals
+## Leadership & Achievements
 
-Led the four-member SINS programming language team, coordinating specifications, integration, documentation and GitHub workflows. I enjoy combining collaborative engineering with product thinking and business knowledge to build useful technology.
+- Vice President, Nepalese Students' Association.
+- Founder and project lead, UnifyOS.
+- Led a four-member SINS programming language development team.
+- Pitch competition winner for NSA-Connect and Border Vision (UnifyOS).
+- President's List — 4 times.
+- Dean's List — 3 times.
+
+**Education:** B.S. Computer and Information Science, Southeast Missouri State University — Expected May 2027.
 
 ## Connect
 
