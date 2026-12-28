@@ -47,7 +47,7 @@ Built and deployed a platform for the Nepalese Students' Association at Southeas
 
 **Stack:** Python, FastAPI, React, TypeScript, PostgreSQL, SQLAlchemy, Alembic, Redis, Celery, pgvector, Docker, Railway, Anthropic and OpenAI APIs.
 
-[Explore the case study](https://sapankhadka.dev/work/nsa-connect) · Deployed for one association; public demo uses fictional data and simulated AI responses.
+[Try the interactive demo](https://sapankhadka.dev/nsa-connect) · [Engineering case study](https://sapankhadka.dev/work/nsa-connect) · Deployed for one association; public demo uses fictional data and simulated AI responses.
 
 ---
 
