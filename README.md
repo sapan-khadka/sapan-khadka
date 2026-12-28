@@ -64,7 +64,7 @@ Built an extensible AI-assisted migration engine for incompatible database schem
 
 **Stack:** Python, FastAPI, React, TypeScript, MySQL, PostgreSQL, Docker, structured LLM outputs, pytest.
 
-[Explore the interactive engineering case study](https://sapankhadka.dev/work/migrato) · Synthetic local MVP; comparative human-effort evaluation pending.
+[Try the interactive demo](https://sapankhadka.dev/demos/migrato/index.html) · [Engineering case study](https://sapankhadka.dev/work/migrato) · Browser-local fictional retail demo; separately validated synthetic parking MVP; comparative human-effort evaluation pending.
 
 ---
 
