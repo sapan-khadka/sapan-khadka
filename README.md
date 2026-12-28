@@ -34,7 +34,7 @@ I build practical, testable software systems with interests in backend engineeri
 
 ## Featured Engineering Projects
 
-**5 public projects · 10 portfolio projects · 18 optimization experiments**
+**5 public projects · 11 portfolio projects · 18 optimization experiments**
 
 ### [Automated A/B Tester](https://github.com/sapan-khadka/Automated-A-B-tester)
 
@@ -98,6 +98,18 @@ Built an AI-assisted organization management platform for the Nepalese Students'
 
 - Membership management, event coordination, financial reporting and attendance tracking.
 - AI-assisted announcements, meeting minutes, checklists and organizational knowledge.
+
+### Migrato — AI-Assisted Database Migration Engine
+
+Built a validated local MVP for migrating synthetic parking-management data from MySQL to PostgreSQL, combining AI-assisted planning with deterministic execution and independent verification.
+
+- Structured AI mapping proposals, human-reviewed transformation plans, read-only preflight and explicit one-time execution approval.
+- Independently verified 10,000 persisted records and 63,000 fields with zero verification errors and zero-cent financial discrepancies.
+- Recorded 616 passing Python tests (1 skipped) and 69 passing frontend regression tests.
+
+**Stack:** Python, FastAPI, React, TypeScript, MySQL, PostgreSQL, Docker.
+
+[Explore the interactive engineering case study](https://sapankhadka.dev/work/migrato) · Validated local MVP using synthetic data; comparative human-effort evaluation pending.
 
 ### UnifyOS — Founder & Project Lead
 
