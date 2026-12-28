@@ -55,7 +55,7 @@ Built and deployed a platform for the Nepalese Students' Association at Southeas
 
 **Independent software engineering project · Validated local MVP · 10,000 records independently verified**
 
-Built a MySQL-to-PostgreSQL migration engine for synthetic parking-management data, separating AI-assisted planning from deterministic execution and independent verification.
+Built an extensible AI-assisted migration engine for incompatible database schemas, separating AI-assisted planning from deterministic execution and independent verification. The initial MySQL-to-PostgreSQL implementation is validated on synthetic parking-management data; other domains require new business rules and verification.
 
 - Structured mapping proposals, human-reviewed business rules, deterministic transformation compilation, relational checks and exact integer-cent reconciliation.
 - Read-only preflight, destination identity checks and explicit one-time execution approval guard database writes.
