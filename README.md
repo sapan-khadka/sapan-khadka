@@ -32,6 +32,74 @@ I build practical, testable software systems with interests in backend engineeri
 
 [View merged pull request #2468](https://github.com/tortoise/tortoise-orm/pull/2468)
 
+## Engineering Experience & Current Initiatives
+
+### NSA-Connect — Full-Stack AI-Assisted Organization Management
+
+**Software Developer & NSA Vice President (Volunteer) · Deployed · ~70–80 members, including 7 board members**
+
+Built and deployed a platform for the Nepalese Students' Association at Southeast Missouri State University to replace fragmented spreadsheets, messaging threads and manual recordkeeping with a shared operational workspace.
+
+- Membership registration and approvals, event planning, task assignment, attendance, treasury records and PDF reporting.
+- Role-aware AI assistant combining Claude, pgvector semantic search, OpenAI embeddings and permission-scoped organizational data tools; AI-generated checklists and meeting minutes remain reviewable before use.
+- Implemented role-based access, receipt capture and secure Cloudinary receipt storage; Redis/Celery supports background notification workflows.
+- Deployed the React/FastAPI application with PostgreSQL on Railway, with automated CI checks covering dependencies, migrations, tests and builds.
+
+**Stack:** Python, FastAPI, React, TypeScript, PostgreSQL, SQLAlchemy, Alembic, Redis, Celery, pgvector, Docker, Railway, Anthropic and OpenAI APIs.
+
+[Explore the case study](https://sapankhadka.dev/work/nsa-connect) · Deployed for one association; public demo uses fictional data and simulated AI responses.
+
+---
+
+### Migrato — AI-Assisted Database Migration Engine
+
+**Independent software engineering project · Validated local MVP · 10,000 records independently verified**
+
+Built a MySQL-to-PostgreSQL migration engine for synthetic parking-management data, separating AI-assisted planning from deterministic execution and independent verification.
+
+- Structured mapping proposals, human-reviewed business rules, deterministic transformation compilation, relational checks and exact integer-cent reconciliation.
+- Read-only preflight, destination identity checks and explicit one-time execution approval guard database writes.
+- Independently matched 10,000 persisted records and 63,000 fields with zero verification errors and zero-cent financial differences.
+- Recorded 616 passing Python tests (1 skipped) and 69 passing frontend regression tests; built reproducible offline benchmarks and a comparative planning evaluation protocol.
+
+**Stack:** Python, FastAPI, React, TypeScript, MySQL, PostgreSQL, Docker, structured LLM outputs, pytest.
+
+[Explore the interactive engineering case study](https://sapankhadka.dev/work/migrato) · Synthetic local MVP; comparative human-effort evaluation pending.
+
+---
+
+### UnifyOS — Multi-Organization Operations Platform
+
+**Founder & Project Lead · Local MVP in active development · University pitch competition winner (Border Vision)**
+
+Extending the experience of NSA-Connect toward a multi-university platform for projects, tasks, organizational communication and AI-assisted planning, with organization-scoped access and data isolation.
+
+- Designed organization-aware work management using composite foreign keys, transactional row-level locking and indexed queries; documented module includes 13 REST operations, 3 relational tables and 2 incremental migrations.
+- Implemented a five-state task review lifecycle with manager approval and persistent decision history.
+- Structured AI task-planning proposals undergo Pydantic validation and human review before task creation.
+- Coordinated development across four specialized Git worktrees with controlled integration and independent QA; documented task-planning checks include 27 backend and 9 frontend tests.
+
+**Stack:** Python, FastAPI, React, TypeScript, PostgreSQL, SQLAlchemy, Pydantic, Redis, Celery, WebSockets, Docker.
+
+[Explore the engineering case study](https://sapankhadka.dev/work/unifyos) · Local development; multi-university production rollout and live AI planning accuracy remain unverified.
+
+---
+
+### AEO — Autonomous Engineering Orchestration
+
+**Creator & Project Lead · Validated local human-supervised workspace v0.1.1**
+
+Built an engineering orchestration workspace that binds AI coding assignments, authorized file scope, pinned Git baselines, versioned handoffs and evidence-bound review decisions.
+
+- Git-based candidate review checks changes against a pinned baseline and allowed paths, separating observed code evidence from operator-reported test results and resource usage.
+- Transactional SQLite persistence supports immutable handoff history, scoped assignments and durable recovery; experimental controller includes dependency-aware scheduling and cycle detection.
+- Recorded 20/20 passing synthetic execution-supervision scenarios in implementation and independent verification; separate offline accounting verification passed 31/31 tests.
+- A human-coordinated synthetic review identified 5/5 seeded defects with zero false positives; demonstrated the V0.1 workflow on one real engineering assignment within AEO itself.
+
+**Stack:** Python, SQLite, Git, versioned structured contracts, dependency graphs, content hashing, Codex handoffs.
+
+[Explore the interactive control room](https://sapankhadka.dev/work/aeo) · Human-operated local prototype; autonomous authenticated execution and production readiness are not established.
+
 ## Featured Engineering Projects
 
 **5 public projects · 11 portfolio projects · 18 optimization experiments**
@@ -89,39 +157,6 @@ Collaborative systems project extending MIT xv6 with selective syscall tracing a
 
 - **FamilyFlow** — Offline-first budgeting and deadline-aware purchase scheduling prototype using Python and Flask, requirements-driven development, UML, and 10 automated tests.
 - **Minimum Cash Flow Debt Simplifier** — Collaborative Java project using weighted graphs, priority queues, and BigDecimal. Reduced six debt edges to three settlements in the sample scenario. Contributed to architecture explanation, technical presentation, and team coordination.
-
-## Engineering Experience & Current Initiatives
-
-### NSA-Connect — Developer & NSA Vice President
-
-Built an AI-assisted organization management platform for the Nepalese Students' Association at Southeast Missouri State University, serving approximately 70–80 members, including seven board members.
-
-- Membership management, event coordination, financial reporting and attendance tracking.
-- AI-assisted announcements, meeting minutes, checklists and organizational knowledge.
-
-### Migrato — AI-Assisted Database Migration Engine
-
-Built a validated local MVP for migrating synthetic parking-management data from MySQL to PostgreSQL, combining AI-assisted planning with deterministic execution and independent verification.
-
-- Structured AI mapping proposals, human-reviewed transformation plans, read-only preflight and explicit one-time execution approval.
-- Independently verified 10,000 persisted records and 63,000 fields with zero verification errors and zero-cent financial discrepancies.
-- Recorded 616 passing Python tests (1 skipped) and 69 passing frontend regression tests.
-
-**Stack:** Python, FastAPI, React, TypeScript, MySQL, PostgreSQL, Docker.
-
-[Explore the interactive engineering case study](https://sapankhadka.dev/work/migrato) · Validated local MVP using synthetic data; comparative human-effort evaluation pending.
-
-### UnifyOS — Founder & Project Lead
-
-An organization management platform in active development, extending the experience gained through NSA-Connect toward a multi-organization university ecosystem.
-
-- Multi-tenant architecture, organization management and AI-assisted workflows.
-- MVP-first development with automated verification and structured engineering governance.
-- Winner of a university pitch competition presenting Border Vision (UnifyOS), the broader multi-university vision of NSA-Connect.
-
-### Autonomous Engineering Orchestration (AEO)
-
-An experimental engineering orchestration system connecting AI-assisted planning, implementation, verification and human oversight.
 
 ## Research Experience
 
