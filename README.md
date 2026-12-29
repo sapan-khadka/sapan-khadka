@@ -77,11 +77,11 @@ I built NSA-Connect after experiencing fragmented membership records, event plan
 - Built founder-controlled organization provisioning, status management and administrator assignment/revocation, alongside organization-scoped project and task workflows.
 - Implemented persisted membership checks, composite foreign keys, transactional locking, realtime authority revalidation and human-approved structured AI proposals.
 - Recorded 75 passing focused SQLite regression tests and 20 passing PostgreSQL/Redis tests, plus frontend build, synthetic browser verification and independent QA.
-- Established an independent private repository for continued development, separate from the deployed NSA-Connect application.
+- Established an independent private repository, separate from the deployed NSA-Connect application; all seven post-merge CI checks passed for the documented MVP baseline.
 
 **Stack:** Python, FastAPI, React, TypeScript, PostgreSQL, SQLAlchemy, Pydantic, Redis, Celery, WebSockets, Docker, pytest, Vitest, Playwright.
 
-[Read the UnifyOS case study](https://sapankhadka.dev/work/unifyos) · [Where it started: NSA-Connect](https://sapankhadka.dev/work/nsa-connect) · Local MVP; live AI disabled by default and multi-university rollout remains a future direction.
+[Try the interactive demo](https://sapankhadka.dev/unifyos) · [Engineering case study](https://sapankhadka.dev/work/unifyos) · [Where it started: NSA-Connect](https://sapankhadka.dev/work/nsa-connect) · Browser-local sandbox with synthetic organizations and simulated AI; independently maintained MVP validated locally, live AI disabled by default, and multi-university rollout remains a future direction.
 
 ---
 
