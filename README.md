@@ -57,12 +57,12 @@ Built and deployed a platform for the Nepalese Students' Association at Southeas
 
 Built an extensible AI-assisted migration engine for incompatible database schemas, separating AI-assisted planning from deterministic execution and independent verification. The initial MySQL-to-PostgreSQL implementation is validated on synthetic parking-management data; other domains require new business rules and verification.
 
-- Structured mapping proposals, human-reviewed business rules, deterministic transformation compilation, relational checks and exact integer-cent reconciliation.
-- Read-only preflight, destination identity checks and explicit one-time execution approval guard database writes.
-- Independently matched 10,000 persisted records and 63,000 fields with zero verification errors and zero-cent financial differences.
+- Structured LLM proposals and strict Pydantic compilation into seven allowlisted transformations, including stable UUIDv5, exact integer-cent conversion and related-payment aggregation.
+- Digest-bound preflight, destination identity checks and short-lived one-time approval gate execution; serializable PostgreSQL transactions, advisory locks and pre-commit rollback safeguard destination writes.
+- Independently matched 10,000 persisted records and 63,000 fields with zero verification errors and zero-cent financial differences; demonstrated rollback, replay rejection and read-only verification after API restart.
 - Recorded 616 passing Python tests (1 skipped) and 69 passing frontend regression tests; built reproducible offline benchmarks and a comparative planning evaluation protocol.
 
-**Stack:** Python, FastAPI, React, TypeScript, MySQL, PostgreSQL, Docker, structured LLM outputs, pytest.
+**Stack:** Python, FastAPI, Pydantic, SQLAlchemy, React, TypeScript, Vite, MySQL, PostgreSQL, PyMySQL, Psycopg, Docker Compose, OpenAI structured outputs, pytest, Hypothesis and Node.js test runner.
 
 [Try the interactive demo](https://sapankhadka.dev/demos/migrato/index.html) · [Engineering case study](https://sapankhadka.dev/work/migrato) · Browser-local fictional retail demo; separately validated synthetic parking MVP; comparative human-effort evaluation pending.
 
@@ -207,6 +207,7 @@ Undergraduate research under the supervision of Dr. Junaid Shuja at Southeast Mi
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
@@ -221,7 +222,7 @@ Undergraduate research under the supervision of Dr. Junaid Shuja at Southeast Mi
 ![QEMU](https://img.shields.io/badge/QEMU-FF6600?style=flat-square&logo=qemu&logoColor=white)
 ![GNU Make](https://img.shields.io/badge/GNU%20Make-334155?style=flat-square)
 
-Additional project experience: containerized development, REST APIs, database migrations (Alembic), automated testing, continuous integration, and UML modeling.
+Additional project experience: OpenAI structured outputs, PyMySQL and Psycopg, schema mapping and independent data reconciliation, transaction isolation and rollback, digest-bound evidence, containerized development, REST APIs, database migrations (Alembic), pytest/Hypothesis and Node.js regression testing, continuous integration, and UML modeling.
 
 ## Leadership & Achievements
 
