@@ -70,18 +70,18 @@ Built an extensible AI-assisted migration engine for incompatible database schem
 
 ### UnifyOS — Multi-Organization Operations Platform
 
-**Founder & Project Lead · Local MVP in active development · University pitch competition winner (Border Vision)**
+**Founder & Project Lead · Locally validated MVP · University pitch competition winner (Border Vision)**
 
-Extending the experience of NSA-Connect toward a multi-university platform for projects, tasks, organizational communication and AI-assisted planning, with organization-scoped access and data isolation.
+I built NSA-Connect after experiencing fragmented membership records, event planning and leadership handovers as vice president of SEMO's Nepalese Students' Association. Once it was deployed for our chapter, I asked why other clubs could not use the same infrastructure while retaining their own records and permissions. That question led to UnifyOS: first a multi-organization workspace, with the broader vision of a campus-wide ecosystem and eventually multiple universities. I won a university pitch competition presenting that vision as Border Vision (UnifyOS).
 
-- Designed organization-aware work management using composite foreign keys, transactional row-level locking and indexed queries; documented module includes 13 REST operations, 3 relational tables and 2 incremental migrations.
-- Implemented a five-state task review lifecycle with manager approval and persistent decision history.
-- Structured AI task-planning proposals undergo Pydantic validation and human review before task creation.
-- Coordinated development across four specialized Git worktrees with controlled integration and independent QA; documented task-planning checks include 27 backend and 9 frontend tests.
+- Built founder-controlled organization provisioning, status management and administrator assignment/revocation, alongside organization-scoped project and task workflows.
+- Implemented persisted membership checks, composite foreign keys, transactional locking, realtime authority revalidation and human-approved structured AI proposals.
+- Recorded 75 passing focused SQLite regression tests and 20 passing PostgreSQL/Redis tests, plus frontend build, synthetic browser verification and independent QA.
+- Established an independent private repository, separate from the deployed NSA-Connect application; all seven post-merge CI checks passed for the documented MVP baseline.
 
-**Stack:** Python, FastAPI, React, TypeScript, PostgreSQL, SQLAlchemy, Pydantic, Redis, Celery, WebSockets, Docker.
+**Stack:** Python, FastAPI, React, TypeScript, PostgreSQL, SQLAlchemy, Pydantic, Redis, Celery, WebSockets, Docker, pytest, Vitest, Playwright.
 
-[Explore the engineering case study](https://sapankhadka.dev/work/unifyos) · Local development; multi-university production rollout and live AI planning accuracy remain unverified.
+[Try the interactive demo](https://sapankhadka.dev/unifyos) · [Engineering case study](https://sapankhadka.dev/work/unifyos) · [Where it started: NSA-Connect](https://sapankhadka.dev/work/nsa-connect) · Browser-local sandbox with synthetic organizations and simulated AI; independently maintained MVP validated locally, live AI disabled by default, and multi-university rollout remains a future direction.
 
 ---
 
