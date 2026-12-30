@@ -36,7 +36,7 @@ I build practical, testable software systems with interests in backend engineeri
 
 ### NSA-Connect — Full-Stack AI-Assisted Organization Management
 
-**Software Developer & NSA Vice President (Volunteer) · Deployed · ~70–80 members, including 7 board members**
+**Software Developer & NSA Vice President (Volunteer) · Deployed · ~150 association members, including 7 board members**
 
 Built and deployed a platform for the Nepalese Students' Association at Southeast Missouri State University to replace fragmented spreadsheets, messaging threads and manual recordkeeping with a shared operational workspace.
 
