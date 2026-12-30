@@ -10,11 +10,11 @@
 
 **Computer and Information Science Senior | Software Engineering & Artificial Intelligence**
 
-I build practical, testable software systems with interests in backend engineering, AI, software architecture, and technology entrepreneurship. My projects span independent development, academic experimentation, and collaborative engineering.
+I build practical, reliable software systems with interests in software architecture, backend development, applied AI, and engineering research. My projects span independent development, open-source contributions, and collaborative engineering.
 
 ## Engineering Focus
 
-![Software Engineering](https://img.shields.io/badge/Software%20Engineering-DBEAFE?style=flat-square&color=DBEAFE&labelColor=DBEAFE) ![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-EDE9FE?style=flat-square&color=EDE9FE&labelColor=EDE9FE) ![Research Interests](https://img.shields.io/badge/Research%20Interests-CFFAFE?style=flat-square&color=CFFAFE&labelColor=CFFAFE) ![Entrepreneurship](https://img.shields.io/badge/Entrepreneurship-D1FAE5?style=flat-square&color=D1FAE5&labelColor=D1FAE5)
+![Software Engineering](https://img.shields.io/badge/Software%20Engineering-DBEAFE?style=flat-square&color=DBEAFE&labelColor=DBEAFE) ![Applied AI](https://img.shields.io/badge/Applied%20AI-EDE9FE?style=flat-square&color=EDE9FE&labelColor=EDE9FE) ![Systems Design](https://img.shields.io/badge/Systems%20Design-CFFAFE?style=flat-square&color=CFFAFE&labelColor=CFFAFE) ![AI Agents](https://img.shields.io/badge/AI%20Agents-D1FAE5?style=flat-square&color=D1FAE5&labelColor=D1FAE5)
 
 ## Open-Source Contributions
 
