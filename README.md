@@ -87,18 +87,18 @@ Extending the experience of NSA-Connect toward a multi-university platform for p
 
 ### AEO — Autonomous Engineering Orchestration
 
-**Creator & Project Lead · Validated local human-supervised workspace v0.1.1**
+**Creator & Project Lead · Local MVP v0.7.0 · Human-supervised execution**
 
-Built an engineering orchestration workspace that binds AI coding assignments, authorized file scope, pinned Git baselines, versioned handoffs and evidence-bound review decisions.
+Built an engineering orchestration workspace for scoped AI coding assignments, pinned Git baselines, versioned handoffs, independent verification and evidence-bound human approvals.
 
-- Git-based candidate review checks changes against a pinned baseline and allowed paths, separating observed code evidence from operator-reported test results and resource usage.
-- Transactional SQLite persistence supports immutable handoff history, scoped assignments and durable recovery; experimental controller includes dependency-aware scheduling and cycle detection.
-- Recorded 20/20 passing synthetic execution-supervision scenarios in implementation and independent verification; separate offline accounting verification passed 31/31 tests.
-- A human-coordinated synthetic review identified 5/5 seeded defects with zero false positives; demonstrated the V0.1 workflow on one real engineering assignment within AEO itself.
+- Explicitly authorized Codex CLI execution, dependency-aware assignment packages, frozen mandatory checks and candidate-bound review; Git integration remains a separate operator decision.
+- Transactional SQLite persistence supports immutable handoff history, execution claims, durable recovery and resource reporting that distinguishes observed evidence from agent-reported results.
+- V0.7.0 passed 97 distinct offline regression tests (93 MVP and 4 executor/recovery tests), plus a mocked desktop/mobile walkthrough.
+- Completed a real pilot in Migrato: implemented JSON/Markdown verification audit exports, conducted independent read-only QA, and completed a separate documentation assignment. Both changes were merged under human approval.
 
-**Stack:** Python, SQLite, Git, versioned structured contracts, dependency graphs, content hashing, Codex handoffs.
+**Stack:** Python, SQLite, Git, Codex CLI, JavaScript, JSON Schema, dependency graphs, content hashing and pytest.
 
-[Explore the interactive control room](https://sapankhadka.dev/work/aeo) · Human-operated local prototype; autonomous authenticated execution and production readiness are not established.
+[Explore the interactive control room and case study](https://sapankhadka.dev/work/aeo) · Local, single-user, human-supervised MVP. The public control room is illustrative; the pilot used mocked export tests and static safety review, not live databases. Full multi-agent autonomy, production readiness and measured efficiency gains remain unverified.
 
 ## Featured Engineering Projects
 
